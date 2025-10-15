@@ -1,0 +1,153 @@
+.matchother-container {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  padding: 30px;
+  color: #333;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  /* background: rgba(255, 255, 255, 0.85); */
+  z-index: 1;
+}
+
+.top-bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.home-btn {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background: #d81b60;
+}
+
+h2 {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #e91e63;
+  margin-bottom: 30px;
+}
+
+.centered-cards {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.card-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 700px;
+}
+
+.match-card {
+  background: #fdfdfd;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.match-card:hover {
+  background: #e91e63;
+  color: white;
+  transform: scale(1.03);
+}
+
+.no-match {
+  font-size: 16px;
+  color: #555;
+}
+
+.bottom-bar {
+  position: relative;
+  z-index: 2;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.download-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #388e3c;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.profile-details p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.close-btn {
+  margin-top: 20px;
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  background: #d81b60;
+}
